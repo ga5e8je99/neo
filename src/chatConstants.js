@@ -31,7 +31,7 @@ export const ACTIONS = {
 const getInitialGeminiKey = () => {
   if (typeof window === "undefined") return "";
   const stored = localStorage.getItem("neoGeminiApiKey");
-  if (stored && stored !== "AIzaSyAvwpIqHyHv74Ok248qoqRcK5a6UHPO9XM" && stored.trim() !== "") {
+  if (stored && stored.trim() !== "") {
     return stored;
   }
   return import.meta.env.VITE_GEMINI_API_KEY || "";

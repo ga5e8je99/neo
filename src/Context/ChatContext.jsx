@@ -22,7 +22,7 @@ export const ChatProvider = ({ children }) => {
       const savedMode = localStorage.getItem("neoChatMode");
       const savedGeminiKey = localStorage.getItem("neoGeminiApiKey");
       const activeGeminiKey =
-        savedGeminiKey && savedGeminiKey !== "AIzaSyAvwpIqHyHv74Ok248qoqRcK5a6UHPO9XM" && savedGeminiKey.trim() !== ""
+        savedGeminiKey && savedGeminiKey.trim() !== ""
           ? savedGeminiKey
           : import.meta.env.VITE_GEMINI_API_KEY || "";
       const savedHfKey = localStorage.getItem("neoHfApiKey");
